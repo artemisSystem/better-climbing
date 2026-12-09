@@ -4,10 +4,6 @@ plugins {
 	id "net.neoforged.moddev"
 }
 
-// minivan {
-// 	version(minecraft_version) // TODO: can omit ()?
-// }
-
 neoForge {
 	neoFormVersion = "26.1-1"
 }

@@ -32,7 +32,7 @@ public abstract class LivingEntityMixin extends Entity {
 
 	@WrapOperation(
 		method = "handleOnClimbable(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;",
-		at = @At(value = "INVOKE", target = "Lnet/minecraft/util/Mth;clamp(DDD)D")
+		at = @At(value = "INVOKE", target = "Ljava/lang/Math;clamp(DDD)D")
 	)
 	private double better_climbing_modifyHorizontalMovementWhenClimbing(double speed, double vanillaSpeedMin, double vanillaSpeedMax, Operation<Double> original) {
 		// no-op on server

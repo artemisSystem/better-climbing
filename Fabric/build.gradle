@@ -9,7 +9,6 @@ dependencies {
 }
 
 loom {
-	mixin.defaultRefmapName = "${mod_id}.refmap.json"
 	runs {
 		client {
 			programArgs "--width=1300", "--height=850"

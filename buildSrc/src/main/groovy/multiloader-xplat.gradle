@@ -43,6 +43,7 @@ repositories {
 	repo it, "https://repo.spongepowered.org/repository/maven-public", "org.spongepowered"
 	repo it, "https://maven.parchmentmc.org", "org.parchmentmc.data"
 	repo it, "https://maven.blamejared.com" // TODO: find out what groups we use
+	repo it, "https://libraries.minecraft.net", "org.lwjgl"
 }
 
 // Declare capabilities on the outgoing configurations.
